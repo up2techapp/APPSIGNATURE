@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Signature de BAT en ligne - Validez vos bons à tirer simplement, rapidement et en toute sécurité. Solution dédiée pour l'imprimerie et la production graphique.">
+    <meta name="keywords" content="signature BAT, bon à tirer, validation en ligne, imprimerie, signature électronique">
+    <title>Signature BAT en ligne - Validez vos bons à tirer simplement et rapidement</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="assets/images/logo.png" alt="Signature BAT en ligne" height="45">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#fonctionnement">Fonctionnement</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#avantages">Avantages</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#pour-qui">Pour qui ?</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#faq">FAQ</a>
+                    </li>
+                </ul>
+                <a href="https://app.signature-bat-en-ligne.fr" class="btn btn-primary btn-nav">
+                    <i class="bi bi-box-arrow-in-right me-2"></i>Commencer gratuitement
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6" data-aos="fade-right" data-aos-duration="1000">
+                    <span class="badge-pill">
+                        <i class="bi bi-stars me-2"></i>Solution #1 pour l'imprimerie
+                    </span>
+                    <h1 class="hero-title">
+                        Signature de <span class="text-gradient">BAT</span> en ligne
+                    </h1>
+                    <p class="hero-subtitle">
+                        Validez vos bons à tirer <strong>simplement</strong>, <strong>rapidement</strong> et en toute <strong>sécurité</strong>.
+                        La solution dédiée pour gérer la validation, centraliser les échanges et fluidifier votre processus.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="https://app.signature-bat-en-ligne.fr" class="btn btn-primary btn-lg me-3">
+                            <i class="bi bi-rocket-takeoff me-2"></i>Essayer gratuitement
+                        </a>
+                        <a href="#fonctionnement" class="btn btn-outline-primary btn-lg">
+                            <i class="bi bi-play-circle me-2"></i>Voir comment ça marche
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="85">0</span><span class="stat-suffix">%</span>
+                            <span class="stat-label">Temps gagné</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="3">0</span><span class="stat-suffix">x</span>
+                            <span class="stat-label">Plus de conversions</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="100">0</span><span class="stat-suffix">%</span>
+                            <span class="stat-label">Sécurisé</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                    <div class="hero-image-wrapper">
+                        <div class="floating-card card-1" data-aos="fade-down" data-aos-delay="600">
+                            <i class="bi bi-check-circle-fill text-success"></i>
+                            <span>BAT Validé</span>
+                        </div>
+                        <div class="floating-card card-2" data-aos="fade-up" data-aos-delay="800">
+                            <i class="bi bi-clock-fill text-primary"></i>
+                            <span>2 min</span>
+                        </div>
+                        <div class="floating-card card-3" data-aos="fade-left" data-aos-delay="1000">
+                            <i class="bi bi-shield-check text-success"></i>
+                            <span>Signature sécurisée</span>
+                        </div>
+                        <img src="assets/images/mascot.png" alt="Signature BAT Mascotte" class="hero-mascot">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-wave">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 120L60 105C120 90 240 60 360 45C480 30 600 30 720 37.5C840 45 960 60 1080 67.5C1200 75 1320 75 1380 75L1440 75V120H1380C1320 120 1200 120 1080 120C960 120 840 120 720 120C600 120 480 120 360 120C240 120 120 120 60 120H0Z" fill="white"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- What is BAT Section -->
+    <section class="section-padding bg-white" id="quest-ce-que">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <div class="info-card-wrapper">
+                        <div class="info-card main-card">
+                            <div class="icon-box">
+                                <i class="bi bi-file-earmark-check"></i>
+                            </div>
+                            <h4>Bon à Tirer</h4>
+                            <p>Document contractuel validant la conformité avant impression</p>
+                        </div>
+                        <div class="info-card floating-1">
+                            <i class="bi bi-palette text-primary"></i>
+                            <span>Colorimétrie CMJN</span>
+                        </div>
+                        <div class="info-card floating-2">
+                            <i class="bi bi-arrows-fullscreen text-primary"></i>
+                            <span>Zones de fond perdu</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <span class="section-badge">Comprendre le BAT</span>
+                    <h2 class="section-title">Qu'est-ce qu'un BAT et pourquoi est-il <span class="text-gradient">crucial</span> ?</h2>
+                    <p class="section-text">
+                        Le <strong>bon à tirer (BAT)</strong> est une étape contractuelle indispensable avant toute impression numérique ou production physique.
+                        Il s'agit d'une maquette numérique permettant de vérifier la conformité du document avant lancement.
+                    </p>
+                    <div class="feature-list">
+                        <div class="feature-item">
+                            <i class="bi bi-check2-circle"></i>
+                            <span>Engage la responsabilité imprimeur et client</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="bi bi-check2-circle"></i>
+                            <span>Évite litiges, retards et erreurs coûteuses</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="bi bi-check2-circle"></i>
+                            <span>Validation claire et tracée</span>
+                        </div>
+                    </div>
+                    <a href="https://app.signature-bat-en-ligne.fr" class="btn btn-primary mt-4">
+                        <i class="bi bi-arrow-right me-2"></i>Créer mon premier BAT
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How it works Section -->
+    <section class="section-padding bg-light" id="fonctionnement">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <span class="section-badge">Processus simplifié</span>
+                <h2 class="section-title">Comment fonctionne la <span class="text-gradient">signature de BAT</span> en ligne ?</h2>
+                <p class="section-subtitle">Un processus en 5 étapes simples pour une validation rapide et sécurisée</p>
+            </div>
+
+            <div class="process-timeline">
+                <div class="row">
+                    <div class="col-lg col-md-6 mb-4" data-aos="fade-up" data-aos-delay="0">
+                        <div class="process-card">
+                            <div class="process-number">1</div>
+                            <div class="process-icon">
+                                <i class="bi bi-cloud-upload"></i>
+                            </div>
+                            <h5>Envoyez votre fichier</h5>
+                            <p>Uploadez votre PDF ou fichier print en quelques secondes</p>
+                        </div>
+                    </div>
+                    <div class="col-lg col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+                        <div class="process-card">
+                            <div class="process-number">2</div>
+                            <div class="process-icon">
+                                <i class="bi bi-send"></i>
+                            </div>
+                            <h5>Invitez votre client</h5>
+                            <p>Envoi d'un lien sécurisé pour consultation</p>
+                        </div>
+                    </div>
+                    <div class="col-lg col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
+                        <div class="process-card">
+                            <div class="process-number">3</div>
+                            <div class="process-icon">
+                                <i class="bi bi-eye"></i>
+                            </div>
+                            <h5>Vérification</h5>
+                            <p>Consultation de la maquette et ajout de commentaires</p>
+                        </div>
+                    </div>
+                    <div class="col-lg col-md-6 mb-4" data-aos="fade-up" data-aos-delay="300">
+                        <div class="process-card">
+                            <div class="process-number">4</div>
+                            <div class="process-icon">
+                                <i class="bi bi-pen"></i>
+                            </div>
+                            <h5>Signature</h5>
+                            <p>Validation ou refus via signature électronique</p>
+                        </div>
+                    </div>
+                    <div class="col-lg col-md-6 mb-4" data-aos="fade-up" data-aos-delay="400">
+                        <div class="process-card active">
+                            <div class="process-number">5</div>
+                            <div class="process-icon">
+                                <i class="bi bi-check-lg"></i>
+                            </div>
+                            <h5>Confirmation</h5>
+                            <p>Accusé de réception et traçabilité complète</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Procedure Accordion -->
+            <div class="accordion-wrapper mt-5" data-aos="fade-up">
+                <h4 class="mb-4 text-center">Détails de la procédure de validation</h4>
+                <div class="accordion" id="procedureAccordion">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1">
+                                <i class="bi bi-file-earmark-pdf me-3"></i>Envoi et analyse des fichiers
+                            </button>
+                        </h2>
+                        <div id="collapse1" class="accordion-collapse collapse show" data-bs-parent="#procedureAccordion">
+                            <div class="accordion-body">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <ul class="check-list">
+                                            <li><i class="bi bi-check2"></i>Envoi de fichiers PDF et formats print</li>
+                                            <li><i class="bi bi-check2"></i>Analyse de la mise en page et alignement</li>
+                                            <li><i class="bi bi-check2"></i>Vérification des éléments graphiques</li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <ul class="check-list">
+                                            <li><i class="bi bi-check2"></i>Contrôle des zones de fond perdu</li>
+                                            <li><i class="bi bi-check2"></i>Vérification de la résolution</li>
+                                            <li><i class="bi bi-check2"></i>Détection automatique des erreurs</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2">
+                                <i class="bi bi-palette me-3"></i>Contrôle colorimétrique
+                            </button>
+                        </h2>
+                        <div id="collapse2" class="accordion-collapse collapse" data-bs-parent="#procedureAccordion">
+                            <div class="accordion-body">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <ul class="check-list">
+                                            <li><i class="bi bi-check2"></i>Contrôle de la colorimétrie CMJN</li>
+                                            <li><i class="bi bi-check2"></i>Vérification des tons Pantone</li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <ul class="check-list">
+                                            <li><i class="bi bi-check2"></i>Analyse du taux d'encrage</li>
+                                            <li><i class="bi bi-check2"></i>Simulation d'impression</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3">
+                                <i class="bi bi-chat-dots me-3"></i>Annotation et collaboration
+                            </button>
+                        </h2>
+                        <div id="collapse3" class="accordion-collapse collapse" data-bs-parent="#procedureAccordion">
+                            <div class="accordion-body">
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <ul class="check-list">
+                                            <li><i class="bi bi-check2"></i>Annotation directe sur fichier PDF</li>
+                                            <li><i class="bi bi-check2"></i>Échanges centralisés</li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <ul class="check-list">
+                                            <li><i class="bi bi-check2"></i>Validation multiple si plusieurs décideurs</li>
+                                            <li><i class="bi bi-check2"></i>Versionnage des fichiers</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-5" data-aos="fade-up">
+                <a href="https://app.signature-bat-en-ligne.fr" class="btn btn-primary btn-lg">
+                    <i class="bi bi-rocket-takeoff me-2"></i>Tester la solution maintenant
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Animated Stats Comparison Module -->
+    <section class="section-padding stats-section" id="stats">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <span class="section-badge light">Résultats prouvés</span>
+                <h2 class="section-title text-white">Gagnez du temps, augmentez vos <span class="text-gradient-light">conversions</span></h2>
+                <p class="section-subtitle text-white-50">Découvrez l'impact réel de la signature de BAT en ligne sur votre activité</p>
+            </div>
+
+            <div class="comparison-module" data-aos="fade-up">
+                <div class="row">
+                    <!-- Before -->
+                    <div class="col-lg-5">
+                        <div class="comparison-card before">
+                            <div class="comparison-header">
+                                <i class="bi bi-x-circle"></i>
+                                <h4>Processus traditionnel</h4>
+                            </div>
+                            <div class="comparison-stats">
+                                <div class="stat-row">
+                                    <span class="stat-label">Temps moyen de validation</span>
+                                    <span class="stat-value negative">
+                                        <span class="counter" data-target="5">0</span> jours
+                                    </span>
+                                </div>
+                                <div class="stat-row">
+                                    <span class="stat-label">Taux de signature</span>
+                                    <span class="stat-value negative">
+                                        <span class="counter" data-target="45">0</span>%
+                                    </span>
+                                </div>
+                                <div class="stat-row">
+                                    <span class="stat-label">Erreurs de validation</span>
+                                    <span class="stat-value negative">
+                                        <span class="counter" data-target="23">0</span>%
+                                    </span>
+                                </div>
+                                <div class="stat-row">
+                                    <span class="stat-label">Litiges annuels</span>
+                                    <span class="stat-value negative">
+                                        <span class="counter" data-target="12">0</span>+
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="comparison-issues">
+                                <span><i class="bi bi-x"></i>Emails dispersés</span>
+                                <span><i class="bi bi-x"></i>PDF perdus</span>
+                                <span><i class="bi bi-x"></i>Pas de traçabilité</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Arrow -->
+                    <div class="col-lg-2 d-flex align-items-center justify-content-center">
+                        <div class="comparison-arrow" data-aos="zoom-in" data-aos-delay="300">
+                            <i class="bi bi-arrow-right d-none d-lg-block"></i>
+                            <i class="bi bi-arrow-down d-lg-none"></i>
+                        </div>
+                    </div>
+
+                    <!-- After -->
+                    <div class="col-lg-5">
+                        <div class="comparison-card after">
+                            <div class="comparison-header">
+                                <i class="bi bi-check-circle"></i>
+                                <h4>Avec Signature BAT en ligne</h4>
+                            </div>
+                            <div class="comparison-stats">
+                                <div class="stat-row">
+                                    <span class="stat-label">Temps moyen de validation</span>
+                                    <span class="stat-value positive">
+                                        <span class="counter" data-target="2">0</span> heures
+                                    </span>
+                                </div>
+                                <div class="stat-row">
+                                    <span class="stat-label">Taux de signature</span>
+                                    <span class="stat-value positive">
+                                        <span class="counter" data-target="94">0</span>%
+                                    </span>
+                                </div>
+                                <div class="stat-row">
+                                    <span class="stat-label">Erreurs de validation</span>
+                                    <span class="stat-value positive">
+                                        <span class="counter" data-target="2">0</span>%
+                                    </span>
+                                </div>
+                                <div class="stat-row">
+                                    <span class="stat-label">Litiges annuels</span>
+                                    <span class="stat-value positive">
+                                        <span class="counter" data-target="0">0</span>
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="comparison-benefits">
+                                <span><i class="bi bi-check"></i>Tout centralisé</span>
+                                <span><i class="bi bi-check"></i>100% traçable</span>
+                                <span><i class="bi bi-check"></i>Légalement valide</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Animated Progress Bars -->
+                <div class="progress-comparison mt-5" data-aos="fade-up" data-aos-delay="200">
+                    <div class="row">
+                        <div class="col-md-4 mb-4">
+                            <div class="progress-item">
+                                <div class="progress-header">
+                                    <span>Temps gagné</span>
+                                    <span class="progress-value">85%</span>
+                                </div>
+                                <div class="progress custom-progress">
+                                    <div class="progress-bar animated-bar" data-width="85"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-4">
+                            <div class="progress-item">
+                                <div class="progress-header">
+                                    <span>Augmentation conversions</span>
+                                    <span class="progress-value">+109%</span>
+                                </div>
+                                <div class="progress custom-progress">
+                                    <div class="progress-bar animated-bar" data-width="100"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-4">
+                            <div class="progress-item">
+                                <div class="progress-header">
+                                    <span>Réduction des litiges</span>
+                                    <span class="progress-value">-100%</span>
+                                </div>
+                                <div class="progress custom-progress">
+                                    <div class="progress-bar animated-bar" data-width="100"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-5" data-aos="fade-up">
+                <a href="https://app.signature-bat-en-ligne.fr" class="btn btn-light btn-lg">
+                    <i class="bi bi-graph-up-arrow me-2"></i>Booster ma productivité
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="section-padding bg-white" id="avantages">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <span class="section-badge">Pourquoi nous choisir</span>
+                <h2 class="section-title">Les bénéfices concrets de la <span class="text-gradient">validation de BAT</span> en ligne</h2>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="0">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="bi bi-lightning-charge"></i>
+                        </div>
+                        <h4>Gain de temps et productivité</h4>
+                        <ul class="benefit-list">
+                            <li><i class="bi bi-check2"></i>Réduction drastique des délais de validation</li>
+                            <li><i class="bi bi-check2"></i>Fin des allers-retours emails</li>
+                            <li><i class="bi bi-check2"></i>Plus de PDF dispersés</li>
+                            <li><i class="bi bi-check2"></i>Accélération de la production</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="benefit-card featured">
+                        <div class="benefit-badge">Le plus populaire</div>
+                        <div class="benefit-icon">
+                            <i class="bi bi-shield-check"></i>
+                        </div>
+                        <h4>Sécurité juridique et traçabilité</h4>
+                        <ul class="benefit-list">
+                            <li><i class="bi bi-check2"></i>Signature électronique horodatée</li>
+                            <li><i class="bi bi-check2"></i>Historique complet des validations</li>
+                            <li><i class="bi bi-check2"></i>Preuve de validation en cas de litige</li>
+                            <li><i class="bi bi-check2"></i>Conformité légale garantie</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">
+                            <i class="bi bi-patch-check"></i>
+                        </div>
+                        <h4>Qualité et conformité</h4>
+                        <ul class="benefit-list">
+                            <li><i class="bi bi-check2"></i>Meilleur contrôle qualité BAT</li>
+                            <li><i class="bi bi-check2"></i>Détection des erreurs de mise en page</li>
+                            <li><i class="bi bi-check2"></i>Simulation d'impression</li>
+                            <li><i class="bi bi-check2"></i>Échantillon physique possible</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-4" data-aos="fade-up">
+                <a href="https://app.signature-bat-en-ligne.fr" class="btn btn-primary btn-lg">
+                    <i class="bi bi-gift me-2"></i>Profiter de ces avantages
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- For Who Section -->
+    <section class="section-padding bg-light" id="pour-qui">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <span class="section-badge">Nos utilisateurs</span>
+                <h2 class="section-title">Pour qui est faite la signature de <span class="text-gradient">BAT en ligne</span> ?</h2>
+                <p class="section-subtitle">Une solution adaptée à tous les acteurs de la chaîne graphique</p>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="0">
+                    <div class="target-card">
+                        <div class="target-icon">
+                            <i class="bi bi-printer"></i>
+                        </div>
+                        <h5>Imprimeurs</h5>
+                        <p>Imprimerie en ligne et traditionnelle</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="target-card">
+                        <div class="target-icon">
+                            <i class="bi bi-megaphone"></i>
+                        </div>
+                        <h5>Agences de communication</h5>
+                        <p>Gestion multi-clients simplifiée</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="target-card">
+                        <div class="target-icon">
+                            <i class="bi bi-palette2"></i>
+                        </div>
+                        <h5>Graphistes & Designers</h5>
+                        <p>Studios créatifs et freelances</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="target-card">
+                        <div class="target-icon">
+                            <i class="bi bi-graph-up"></i>
+                        </div>
+                        <h5>Responsables Marketing</h5>
+                        <p>Validation rapide des supports</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="400">
+                    <div class="target-card">
+                        <div class="target-icon">
+                            <i class="bi bi-building"></i>
+                        </div>
+                        <h5>PME / PMI</h5>
+                        <p>Production de documents print</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="500">
+                    <div class="target-card">
+                        <div class="target-icon">
+                            <i class="bi bi-briefcase"></i>
+                        </div>
+                        <h5>Toute entreprise</h5>
+                        <p>Processus de validation fiabilisé</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Use Cases Section -->
+    <section class="section-padding bg-white">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <span class="section-badge">Cas d'usage</span>
+                    <h2 class="section-title">Des <span class="text-gradient">cas concrets</span> d'utilisation</h2>
+                    <p class="section-text mb-4">
+                        Découvrez comment nos utilisateurs optimisent leur processus de validation au quotidien.
+                    </p>
+
+                    <div class="accordion" id="useCasesAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#useCase1">
+                                    <i class="bi bi-file-earmark-richtext me-3"></i>Validation de flyer
+                                </button>
+                            </h2>
+                            <div id="useCase1" class="accordion-collapse collapse show" data-bs-parent="#useCasesAccordion">
+                                <div class="accordion-body">
+                                    Validation rapide d'un flyer avant impression avec vérification des couleurs, du texte et de la mise en page.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#useCase2">
+                                    <i class="bi bi-book me-3"></i>Catalogue multi-pages
+                                </button>
+                            </h2>
+                            <div id="useCase2" class="accordion-collapse collapse" data-bs-parent="#useCasesAccordion">
+                                <div class="accordion-body">
+                                    Approbation d'un catalogue complet avec validation multiple en ligne par plusieurs décideurs.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#useCase3">
+                                    <i class="bi bi-chat-square-text me-3"></i>Centralisation des commentaires
+                                </button>
+                            </h2>
+                            <div id="useCase3" class="accordion-collapse collapse" data-bs-parent="#useCasesAccordion">
+                                <div class="accordion-body">
+                                    Tous les échanges entre client, graphiste et imprimeur centralisés sur une seule plateforme.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#useCase4">
+                                    <i class="bi bi-clock-history me-3"></i>Suivi des corrections
+                                </button>
+                            </h2>
+                            <div id="useCase4" class="accordion-collapse collapse" data-bs-parent="#useCasesAccordion">
+                                <div class="accordion-body">
+                                    Versionnage des fichiers et suivi de l'historique complet des modifications.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#useCase5">
+                                    <i class="bi bi-shield-lock me-3"></i>Projets à forts enjeux
+                                </button>
+                            </h2>
+                            <div id="useCase5" class="accordion-collapse collapse" data-bs-parent="#useCasesAccordion">
+                                <div class="accordion-body">
+                                    Sécurisation des projets à forts enjeux financiers avec preuve juridique de validation.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="expertise-card">
+                        <div class="expertise-icon">
+                            <i class="bi bi-award"></i>
+                        </div>
+                        <h4>Une expertise métier pensée pour l'impression</h4>
+                        <p>
+                            Contrairement aux outils génériques, <strong>signature-bat-en-ligne.fr</strong> est conçu avec une véritable expertise imprimante.
+                        </p>
+                        <ul class="expertise-list">
+                            <li><i class="bi bi-check-circle-fill"></i>Audit de conformité BAT</li>
+                            <li><i class="bi bi-check-circle-fill"></i>Gestion du versionnage de fichiers</li>
+                            <li><i class="bi bi-check-circle-fill"></i>Respect des normes d'impression</li>
+                            <li><i class="bi bi-check-circle-fill"></i>Validation graphique précise</li>
+                        </ul>
+                        <a href="https://app.signature-bat-en-ligne.fr" class="btn btn-primary mt-3">
+                            <i class="bi bi-box-arrow-in-right me-2"></i>Découvrir l'outil
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section-padding bg-light" id="faq">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <span class="section-badge">Questions fréquentes</span>
+                <h2 class="section-title">Tout savoir sur la <span class="text-gradient">signature de BAT</span></h2>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion faq-accordion" id="faqAccordion" data-aos="fade-up">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    La signature de BAT en ligne est-elle légale ?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    <strong>Oui, absolument.</strong> La signature électronique utilisée respecte le cadre légal en vigueur et possède une valeur juridique reconnue. Elle constitue une preuve contractuelle valable au même titre qu'une signature manuscrite, sécurisant ainsi la responsabilité de l'imprimeur et celle du client.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    Quels formats de fichiers sont acceptés ?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Notre plateforme accepte tous les formats courants de l'industrie graphique : PDF, PDF/X, JPEG, PNG, TIFF, et bien d'autres. Les fichiers sont analysés automatiquement pour vérifier leur conformité aux normes d'impression.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    Puis-je avoir plusieurs validateurs sur un même BAT ?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Oui, notre solution permet la validation multiple en ligne. Vous pouvez inviter plusieurs décideurs à valider un même document, chacun recevant son propre lien sécurisé. L'impression ne démarre qu'une fois toutes les validations obtenues.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                    Comment fonctionne la traçabilité ?
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Chaque action sur la plateforme est horodatée et enregistrée : consultation du document, ajout de commentaires, demande de révision, validation ou refus. Un accusé de réception est généré automatiquement, constituant une preuve juridique en cas de litige.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                                    Pourquoi choisir signature-bat-en-ligne.fr plutôt qu'un outil générique ?
+                                </button>
+                            </h2>
+                            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Parce que la validation d'un BAT n'est pas qu'une formalité. C'est une étape stratégique, contractuelle et technique qui mérite un outil pensé pour le monde du print. Notre solution intègre les contraintes réelles de l'imprimerie : colorimétrie, fond perdu, résolution, et bien plus encore.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content" data-aos="zoom-in">
+                <h2>Prêt à simplifier vos validations de BAT ?</h2>
+                <p>Rejoignez les professionnels qui ont déjà transformé leur processus de validation</p>
+                <div class="cta-buttons">
+                    <a href="https://app.signature-bat-en-ligne.fr" class="btn btn-light btn-lg me-3">
+                        <i class="bi bi-rocket-takeoff me-2"></i>Essayer gratuitement
+                    </a>
+                    <a href="https://app.signature-bat-en-ligne.fr" class="btn btn-outline-light btn-lg">
+                        <i class="bi bi-calendar-check me-2"></i>Demander une démo
+                    </a>
+                </div>
+                <div class="cta-features">
+                    <span><i class="bi bi-check-circle"></i>Sans engagement</span>
+                    <span><i class="bi bi-check-circle"></i>Configuration en 2 minutes</span>
+                    <span><i class="bi bi-check-circle"></i>Support inclus</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <img src="assets/images/logo.png" alt="Signature BAT en ligne" height="40" class="mb-3">
+                    <p class="footer-text">
+                        La solution dédiée pour gérer la validation de bon à tirer, centraliser les échanges et sécuriser vos signatures électroniques.
+                    </p>
+                    <div class="social-links">
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4">
+                    <h6>Produit</h6>
+                    <ul class="footer-links">
+                        <li><a href="#fonctionnement">Fonctionnement</a></li>
+                        <li><a href="#avantages">Avantages</a></li>
+                        <li><a href="#pour-qui">Pour qui ?</a></li>
+                        <li><a href="https://app.signature-bat-en-ligne.fr">Tarifs</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4">
+                    <h6>Ressources</h6>
+                    <ul class="footer-links">
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4">
+                    <h6>Légal</h6>
+                    <ul class="footer-links">
+                        <li><a href="#">Mentions légales</a></li>
+                        <li><a href="#">CGU</a></li>
+                        <li><a href="#">Confidentialité</a></li>
+                        <li><a href="#">Cookies</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 mb-4">
+                    <h6>Contact</h6>
+                    <ul class="footer-links">
+                        <li><a href="mailto:contact@signature-bat-en-ligne.fr"><i class="bi bi-envelope me-2"></i>Contact</a></li>
+                    </ul>
+                    <a href="https://app.signature-bat-en-ligne.fr" class="btn btn-primary btn-sm mt-3">
+                        Commencer
+                    </a>
+                </div>
+            </div>
+            <hr>
+            <div class="footer-bottom">
+                <p>&copy; 2025 signature-bat-en-ligne.fr - Tous droits réservés</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>
